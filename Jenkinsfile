@@ -15,7 +15,7 @@ pipeline {
 
         stage('2. Application Build & Test') {
             steps {
-                bat 'C:\Users\student\AppData\Roaming\uv\python\cpython-3.14.7-windows-x86_64-none\python.exe'
+                bat '"C:\\Users\\student\\AppData\\Roaming\\uv\\python\\cpython-3.14.7-windows-x86_64-none\\python.exe" app.py'
             }
         }
 
